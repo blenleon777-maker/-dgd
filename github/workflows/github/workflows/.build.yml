@@ -1,4 +1,4 @@
-Simon_12, [05.12.2026 1:07]
+
 name: build
 on: [push, workflow_dispatch]
 jobs:
