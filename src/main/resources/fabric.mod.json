@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "armwatch",
+  "version": "${version}",
+  "name": "Arm Watch",
+  "description": "Watch on your hand in first person.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.armwatch.ArmWatchClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
